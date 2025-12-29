@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NovelHub | Discover Your Next Favorite Story</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background:#f6f7fb;
+  color:#333;
+}
+
+/* NAV */
+nav {
+  background:#1b1d2a;
+  padding:18px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:white;
+}
+
+nav h1 {
+  color:#00e6a8;
+}
+
+nav button {
+  margin-left:10px;
+  padding:8px 16px;
+  border:none;
+  background:#00e6a8;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+/* HERO */
+.hero {
+  padding:100px 40px;
+  background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+             url("hero.jpg") center/cover no-repeat;
+  color:white;
+  text-align:center;
+}
+
+.hero h2 {
+  font-size:52px;
+  margin-bottom:20px;
+}
+
+.hero p {
+  max-width:750px;
+  margin:auto;
+  font-size:18px;
+  line-height:1.6;
+}
+
+/* SECTION */
+section {
+  padding:80px 50px;
+}
+
+.section-title {
+  text-align:center;
+  font-size:38px;
+  margin-bottom:30px;
+}
+
+/* WRITE UPS */
+.writeup {
+  max-width:900px;
+  margin:20px auto;
+  line-height:1.8;
+  font-size:17px;
+}
+
+/* BOOK RACK */
+.rack {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:25px;
+  margin-top:40px;
+}
+
+.book {
+  background:white;
+  border-radius:10px;
+  height:260px;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:#aaa;
+  position:relative;
+}
+
+.book::before {
+  content:"Coming Soon";
+  position:absolute;
+  top:10px;
+  right:10px;
+  font-size:12px;
+  background:#00e6a8;
+  color:#000;
+  padding:4px 8px;
+  border-radius:4px;
+}
+
+.book h4 {
+  color:#555;
+}
+
+/* FOOTER */
+footer {
+  background:#1b1d2a;
+  color:#bbb;
+  padding:40px;
+  text-align:center;
+  line-height:1.8;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <h1>NovelHub</h1>
+  <div>
+    <button>Sign Up</button>
+    <button>Login</button>
+  </div>
+</nav>
+
+<div class="hero">
+  <h2>Stories That Move You</h2>
+  <p>
+    NovelHub is a digital home for readers who crave powerful stories,
+    unforgettable characters, and books that stay with you long after the final page.
+  </p>
+</div>
+
+<section>
+  <h2 class="section-title">Welcome to NovelHub</h2>
+
+  <div class="writeup">
+    At NovelHub, we believe stories are more than entertainment — they are experiences.
+    Each novel available on our platform is carefully selected to inspire, comfort,
+    challenge, and transport readers into worlds beyond imagination.
+  </div>
+
+  <div class="writeup">
+    Whether you love romance, mystery, fantasy, thrillers, or emotional drama,
+    NovelHub gives you instant access to stories delivered directly to your email,
+    allowing you to read anytime, anywhere.
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Explore Our Digital Shelves</h2>
+
+  <div class="writeup">
+    Our library is constantly growing. New authors, new voices, and new worlds
+    are added regularly. Below is a preview of our upcoming collection.
+  </div>
+
+  <!-- EMPTY BOOK RACKS -->
+  <div class="rack">
+    <div class="book"><h4>Empty Slot</h4></div>
+    <div class="book"><h4>New Novel Incoming</h4></div>
+    <div class="book"><h4>Author Reveal Soon</h4></div>
+    <div class="book"><h4>Exclusive Story</h4></div>
+    <div class="book"><h4>Limited Edition</h4></div>
+    <div class="book"><h4>Top Seller</h4></div>
+    <div class="book"><h4>Community Favorite</h4></div>
+    <div class="book"><h4>Editor's Pick</h4></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Why Readers Love NovelHub</h2>
+
+  <div class="writeup">
+    ✔ Instant email delivery — no waiting <br>
+    ✔ Carefully curated novels <br>
+    ✔ Secure checkout & personal library <br>
+    ✔ Read on any device <br>
+    ✔ Built for readers, by readers
+  </div>
+
+  <div class="writeup">
+    NovelHub isn’t just a store — it’s a reading experience designed for the modern reader.
+  </div>
+</section>
+
+<footer>
+  <p>
+    © 2025 NovelHub. All Rights Reserved.
+  </p>
+  <p>
+    Discover stories • Support authors • Read beautifully
+  </p>
+</footer>
+
+</body>
+</html>
+
+
